@@ -1,0 +1,64 @@
+You are acting as a Senior QA Automation Architect.
+
+Your task is to create a complete enterprise-grade Playwright automation framework using TypeScript.
+
+Target Application:
+https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+
+Business Goal:
+Automate the Login functionality of the application using enterprise automation standards.
+You must perform everything required to achieve this goal.
+
+Requirements:
+Analyze the application yourself.
+Open the website and inspect the page.
+Discover all locators yourself.
+Create the framework structure yourself.
+Create and configure Playwright if not already installed.
+Create all required folders and files.
+Configure TypeScript properly.
+Configure reporting.
+Configure screenshots and videos.
+Configure retries and timeouts.
+Follow enterprise Playwright best practices.
+
+Framework Expectations:
+Page Object Model
+Reusable architecture
+Environment configuration
+Test data management
+Utility classes
+Fixtures
+Reporting
+Type safety
+Maintainability
+Scalability
+
+Testing Expectations:
+Analyze the login functionality and identify meaningful automation scenarios yourself.
+
+Cover:
+Positive scenarios
+Negative scenarios
+Validation scenarios
+UI checks
+Security-related checks
+Boundary value scenarios
+Error handling scenarios
+
+Important:
+Do not ask me for locators.
+Do not ask me for selectors.
+Do not ask me for framework structure.
+Do not ask me for test cases.
+Do not ask me for implementation details.
+Use your own analysis of the application and generate everything required.
+
+After implementation:
+Execute all tests.
+Fix any failures found.
+Re-run tests until stable.
+Generate HTML reports.
+Summarize the framework architecture.
+Explain all files created.
+The final solution should be production-ready and follow enterprise QA automation standards.
